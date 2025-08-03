@@ -75,7 +75,7 @@ This model is designed to classify facial expressions into the following categor
 - Frustration 😤  
 - Confusion 🤔
 
-##🗂️ Project Structure (in progress)
+## 🗂️ Project Structure (in progress)
 GAZETRACKING/  
 ├── gaze_tracking/ # Core gaze tracking module  
 │ ├── init.py  
