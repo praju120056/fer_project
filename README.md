@@ -75,7 +75,8 @@ This model is designed to classify facial expressions into the following categor
 - Frustration 😤  
 - Confusion 🤔
 
-## 🗂️ Project Structure (in progress)
+## 🗂️ Project Structure (in progress
+```
 GAZETRACKING/  
 ├── gaze_tracking/ # Core gaze tracking module  
 │ ├── init.py  
@@ -93,7 +94,7 @@ GAZETRACKING/
 ├── README.md # You’re reading it!  
 ├── LICENSE # MIT License info  
 └── .gitignore # Files/folders Git should ignore  
-
+```
 
 🙋‍♂️ Credits & Fork Info
 Original base project by Antoine Lamé
