@@ -70,10 +70,8 @@ This model is designed to classify facial expressions into the following categor
 - Sad 😢  
 - Angry 😠  
 - Surprise 😲  
-- Fear 😨  
 - Neutral 😐  
-- Frustration 😤  
-- Confusion 🤔
+
 
 ## 🗂️ Project Structure (in progress
 ```
