@@ -19,18 +19,18 @@ The aim is to build a real-time system that can:
 
 ---
 
-## 🚀 Features (Planned & In Progress)
+## Features (Planned & In Progress)
 
-- ✅ Gaze tracking via webcam (base repo functionality)
-- ✅ Pupil position and gaze direction analysis
-- 🔄 Integration of emotion classification CNN
-- 🔄 Facial landmark-based feature extraction
-- ⏳ GAN-generated data augmentation (Planned)
-- ⏳ Flask-based demo deployment (Planned)
+- Gaze tracking via webcam (base repo functionality)
+- Pupil position and gaze direction analysis
+- Integration of emotion classification CNN
+- Facial landmark-based feature extraction
+- GAN-generated data augmentation (Planned)
+- Flask-based demo deployment (Planned)
 
 ---
 
-## 💻 Installation
+## Installation
 
 Clone this project:
 ```
@@ -53,7 +53,7 @@ conda activate GazeTracking
 
 Note: Dlib and OpenCV dependencies may require system-level packages. Refer to this guide if needed.
 
-🧪 Usage
+Usage
 To run the base demo (gaze tracking):
 
 python example.py
@@ -62,7 +62,7 @@ To test emotion classification (coming soon):
 python emotion_demo.py
 ```
 
-## 🎯 Target Emotions
+## Target Emotions
 
 This model is designed to classify facial expressions into the following categories:
 
@@ -73,7 +73,7 @@ This model is designed to classify facial expressions into the following categor
 - Neutral 😐  
 
 
-## 🗂️ Project Structure (in progress
+## Project Structure (in progress
 ```
 GAZETRACKING/  
 ├── gaze_tracking/ # Core gaze tracking module  
@@ -94,7 +94,7 @@ GAZETRACKING/
 └── .gitignore # Files/folders Git should ignore  
 ```
 
-🙋‍♂️ Credits & Fork Info
+Credits & Fork Info
 Original base project by Antoine Lamé
 
 This fork by Prajakth N Kumar (BMSCE, Bangalore)
